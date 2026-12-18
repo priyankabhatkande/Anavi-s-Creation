@@ -82,6 +82,10 @@ Run MongoDB locally or create a managed deployment. Set `MONGODB_URI`, for examp
 
 The server-only S3 utility uses the AWS credential provider chain, with optional explicit credentials for local development, and can generate short-lived presigned PUT URLs. Keep the bucket private by default, apply least-privilege IAM, and decide on the public asset delivery model before production. MongoDB stores object keys and image metadata, not image bytes or expiring signed URLs. Product upload APIs are not implemented.
 
+## Admin sign-in setup
+
+Configure the first admin by running `npm run admin:setup` in an interactive terminal after setting `MONGODB_URI` in `.env.local`. The command asks for an admin email and password (password input is hidden), then stores the account and a scrypt password hash in MongoDB's `admin_users` collection. Only the session signing secret stays in `.env.local`; never commit that file. Running setup again replaces the single configured admin account. After setup, restart the app and sign in at `/admin/login`; the protected starter dashboard is at `/admin/dashboard`. Run `npm run admin:migrate` once to move an existing `ADMIN_LOGIN_EMAIL` and `ADMIN_LOGIN_PASSWORD_HASH` from `.env.local` into MongoDB. The forgot-password control currently directs the admin to the store owner; email-based password reset and admin account management are not implemented.
+
 ## Development commands
 
 ```bash

@@ -14,3 +14,5 @@ pnpm-debug.log*
 .vercel/
 .DS_Store
 Thumbs.db
+.mcp.json
+.env.local

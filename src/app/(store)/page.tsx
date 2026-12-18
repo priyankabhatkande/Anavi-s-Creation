@@ -3,22 +3,22 @@ import { ArrowRight, ArrowUpRight, Heart, Star } from "lucide-react";
 import { Container } from "@/components/layout/container";
 
 const image = {
-  hero: "https://lh3.googleusercontent.com/aida/ALJJyrBtcm78efxQlMmxhsrWKey8UHEGes91jTx-IS1wTJ2RuPVWB5U4oAsuvcrNfXJqPhNq833OAdjyxyHcWGZB9T7mPEAgEKIAdk9HUvtVIH50g8mKsIt3T7HMP4Vawwr-TrK2GxfUQ8sJVO_pb0wm3i637L2ky095ynXJsnvD4AaWV258MEZ8FZCAFBwTqTNBXcgKwmErHhIq-Z9MXELhmOe5GrLeZmhFbvT8aQIIi61PYTk6C8T9ds9VmZvMa96O",
+  hero: "/images/home-hero-editorial.jpg",
   product: [
-    "https://lh3.googleusercontent.com/aida/ALJJyrBeP9MH88y-DHhcRdt0RVbCBXBQ-Uqb5uNxfxs_9xo0hnJM4nF_-kffrpRvQcgiSGznOZGec23SuB0CJeK0ks5h-QyFYEp5tHSWKxdkXBZfrtgP441MjiiNvjSkL3jtPq60dlGW4SQFn8BzsI5GK-3QIJXNJEVPQatdoeO8xKr898Kk0GyJi3PHK8lndy6WrrlHFK-za-k1N5YovVUiZS2WhNqMwsr_uQk3MXM06jn4yFM3AekdtnHDwYk",
-    "https://lh3.googleusercontent.com/aida/ALJJyrCUOQBql3Stp-bOU4SE-C49jcxb3tngtT49yL0TO29r86sVesJI5dQR0JMWTAC7LkL8UGl0iU4lL9Y7wFZQ420jESowMAZikl-1iAFo_2_hH72yStoIh6tjv2aGpn5xbL1xjKXPIzHYY_-KGpw5xIzaM9An2cCdOVrRrzEdpLXZMxWTllqUVKiormNS8kuZ-hFr_JkovsobpfEfMqctkM9vmzdsskn18HT2I2OtWZ6kQJtXt1bAV6KXAW4",
-    "https://lh3.googleusercontent.com/aida/ALJJyrB23VOCQNiV16jNVARSmx-hfcNveO3DYvQwb5meL5EDqbXfLxJGQCyq0LHWMiIUikuHnEwRl2ty_s6T3_hAs1Ni1uMm9pq7h1JFdv4B6oB_jw63kijkGRrxbiVckP3HDEf2VlNMSsj_f4w69MxLQocPMyPgOqcsuVcTO0mbYpBcj-YLa9t5TS8PsMloIhgXf0-irDYnOMnJfW0nWbZvBuZMWkdbhp3gxbH8AT34ARVykLFquJjOFTZcXwJgOS1xO9o",
-    "https://lh3.googleusercontent.com/aida/ALJJyrDGu5ozjRTb3Idd4coG3jJHS1sNNiGSbwE-PvER9ncmE06N1ma6XfiIIiaiNQLsPb0JdAaO7os5A9kJJcvyT_tuCJdv91HWA3RtHhoqXI7dB50DkDwws-qOZb2vdxW1kL28OSBpdG911FlgFHYesRjoGc507PfJmesmUuThrSdEyPY1M-dVuDMcoYAVKo1Jt7iwKRowB26FC_mSTEkQcmz5hBu6Gss2Rb6IYvv0FML0yX3XklKYz_9H0YTyw-mJgg",
+    "/images/admin-login-editorial.jpg",
+    "/images/customer-login-editorial.jpg",
+    "/images/dresses-category.jpg",
+    "/images/admin-login-editorial.jpg",
   ],
-  atelier: "https://lh3.googleusercontent.com/aida/ALJJyrCZR4oMY7Kr_Tq8sAlJ8ZhfxnmQ5C4A-iPnEAY793UgLZCNkpuN3VJ7QlPT22IS2rARap0IZ_UXsPRCbR2TO_o_yAiKpOfD_gIAJQHvkEs3nbYyaKiokWIevbJqpKV_do1BlktQd_sLk_phBF_1r4o4uVn7y9pxXxlbbsFD1xYnEonChayhbAUluBc1Sb-hzSCSO_ixlUNVx7BXkw8mcrQw8aiHu78WWT2-Eayowo4p3cmX9OldwA",
+  atelier: "/images/customer-login-editorial.jpg",
 };
 
 const categories = [
   { name: "Sarees", craft: "Banarasi & Kanjeevaram", photo: image.product[0] },
   { name: "Kurtis", craft: "Chanderi & Chikankari", photo: image.product[1] },
-  { name: "Dresses", craft: "Evening & Midi Silhouettes", photo: image.product[2] },
+  { name: "Dresses", craft: "Evening & Midi Silhouettes", photo: "/images/dresses-category.jpg" },
   { name: "Tops", craft: "Organza & Silk Blouses", photo: image.product[3] },
-  { name: "Ethnic Wear", craft: "Anarkalis & Festive Sets", photo: image.hero },
+  { name: "Ethnic Wear", craft: "Anarkalis & Festive Sets", photo: "/images/dresses-category.jpg" },
   { name: "Western Wear", craft: "Tailored Co-ords & Blazers", photo: image.atelier },
 ];
 
@@ -52,14 +52,11 @@ function ProductGrid({ products }: { products: typeof newArrivals }) {
 
 export default function HomePage() {
   return <div className="storefront">
-    <div className="announcement">Complimentary shipping on orders above ₹2,500 <span>·</span> Thoughtfully chosen, beautifully yours</div>
-    <Container><div className="desktop-nav">{["Home", "Sarees", "Kurtis", "Dresses", "Tops", "Ethnic Wear", "Western Wear", "New Arrivals"].map((item) => <Link href="#categories" key={item} className={item === "Home" ? "active" : ""}>{item}</Link>)}</div></Container>
-
-    <section className="hero" style={{ backgroundImage: `url("${image.hero}")` }}>
+    <section className="hero" id="top" style={{ backgroundImage: `url("${image.hero}")` }}>
       <div className="hero-shade" /><Container className="hero-inner"><div className="hero-copy"><p className="hero-kicker">The New Collection</p><span className="hero-rule" /><h1>Style That<br /><em>Tells Your Story.</em></h1><p className="hero-description">Discover beautiful styles crafted for every occasion.</p><div className="hero-actions"><Link className="button button-light" href="#categories">Explore Collection <ArrowUpRight size={16} /></Link><Link className="hero-secondary" href="#new-arrivals">Discover New Arrivals <ArrowRight size={15} /></Link></div></div><div className="hero-index">01 <span /> 03</div></Container>
     </section>
 
-    <section className="category-section" id="categories"><Container><SectionHeading eyebrow="Curated Wardrobes" title="Shop by Category" /><p className="section-intro">Six signature silhouettes blending heritage Indian textiles with contemporary international tailoring.</p><div className="category-grid">{categories.map((category, i) => <Link href="#new-arrivals" className="category-card" key={category.name}><div className="category-photo" style={{ backgroundImage: `url("${category.photo}")` }}><span className="category-number">0{i + 1}</span><span className="category-arrow"><ArrowUpRight size={17} /></span></div><div className="category-meta"><div><h3>{category.name}</h3><p>{category.craft}</p></div><ArrowRight size={15} /></div></Link>)}</div></Container></section>
+    <section className="category-section" id="categories"><Container><SectionHeading eyebrow="Curated Wardrobes" title="Shop by Category" /><p className="section-intro">Six signature silhouettes blending heritage Indian textiles with contemporary international tailoring.</p><div className="category-grid">{categories.map((category, i) => <Link href="#new-arrivals" id={`category-${category.name.toLowerCase().replaceAll(" ", "-")}`} className="category-card" key={category.name}><div className="category-photo" style={{ backgroundImage: `url("${category.photo}")` }}><span className="category-number">0{i + 1}</span><span className="category-arrow"><ArrowUpRight size={17} /></span></div><div className="category-meta"><div><h3>{category.name}</h3><p>{category.craft}</p></div><ArrowRight size={15} /></div></Link>)}</div></Container></section>
 
     <section className="product-section" id="new-arrivals"><Container><SectionHeading eyebrow="Fresh From The Atelier" title="New Arrivals" link="View All New Arrivals" /><ProductGrid products={newArrivals} /></Container></section>
 

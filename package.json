@@ -2,7 +2,7 @@
   "name": "anavis-creation",
   "version": "0.1.0",
   "private": true,
-  "scripts": {"dev":"next dev","build":"next build","start":"next start","lint":"eslint .","type-check":"tsc --noEmit","test":"node --test"},
+  "scripts": {"dev":"next dev","build":"next build","start":"next start","lint":"eslint .","type-check":"tsc --noEmit","test":"node --test","admin:setup":"node scripts/setup-admin-auth.mjs","admin:migrate":"node scripts/migrate-admin-auth-to-db.mjs"},
   "dependencies": {
     "@aws-sdk/client-s3":"^3.1000.0","@aws-sdk/s3-request-presigner":"^3.1000.0","@hookform/resolvers":"^5.2.2","clsx":"^2.1.1","jose":"^6.1.3","lucide-react":"^0.468.0","mongoose":"^9.1.0","next":"16.5.1","react":"^19.2.0","react-dom":"^19.2.0","react-hook-form":"^7.71.1","tailwind-merge":"^3.4.0","zod":"^4.3.5"
   },
